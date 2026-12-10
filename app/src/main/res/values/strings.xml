@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Local Assistant</string>
+    <string name="tile_label">Assistant</string>
+    <string name="a11y_desc">Lets the voice assistant press Home, Back, Recents and open the notification shade. It does not read your screen.</string>
+</resources>
